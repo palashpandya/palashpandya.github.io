@@ -3,7 +3,7 @@ title: Quantum Information Research
 description: Palash Pandya — foundational quantum information, entanglement, nonlocality, and computational research.
 layout: default
 date_created: 2026-03-16
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-04
 ---
 <section class="hero">
 <p class="eyebrow">Foundational quantum information · Computational research</p>
@@ -13,23 +13,34 @@ last_modified_at: 2026-11-25
 <div class="hero-actions"><a class="button" href="{{ '/research/' | relative_url }}">Explore research →</a><a class="link-arrow" href="{{ '/publications/' | relative_url }}">Selected publications ↗</a></div>
 </section>
 <div class="featured-research-grid">
+<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-composite-title">
+<div class="featured-research-header">
+<p class="eyebrow">Composite-dimensional AME states · December 2026</p>
+<p class="featured-research-status"><a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
+</div>
+<h2 id="featured-composite-title">Beyond product constructions</h2>
+<p>Generalized coupled-branch constructions and mixed-phase cancellation give AME(11,30), AME(13,26), and explicit existence ranges for eleven and thirteen parties. Six-level states exhibit both continuous families of inequivalent states and local isolation modulo local unitaries.</p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the preprint overview →</a> <a href="https://arxiv.org/abs/2612.00509">Preprint ↗</a> <a href="https://github.com/palashpandya/ame-constructions-composite">Code and data ↗</a></p>
+</article>
+</div>
+<div class="featured-research-grid">
 <article class="featured-research" aria-labelledby="featured-ame1326-title">
 <div class="featured-research-header">
 <p class="eyebrow">AME(13,26) · 25 November 2026</p>
-<p class="featured-research-status">Research note</p>
+<p class="featured-research-status">Research note · <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
 </div>
 <h2 id="featured-ame1326-title">Thirteen maximally entangled 26-level systems</h2>
 <p>An explicit AME(13,26) state combines a Paley graph, a bipartite Cauchy phase, and Hermite coupling. Exact finite-field checks verify maximal mixing across all 1,716 balanced cuts, reaching local dimension 26 below the thirteen-party coupled-branch range.</p>
-<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-26/' | relative_url }}">Read the AME(13,26) research note →</a></p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-26/' | relative_url }}">Read the AME(13,26) research note →</a> <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Broader preprint ↗</a></p>
 </article>
 <article class="featured-research" aria-labelledby="featured-mixed-phase-title">
 <div class="featured-research-header">
 <p class="eyebrow">Mixed-phase AME(9,6) and AME(7,6) · 2026</p>
-<p class="featured-research-status">Manuscript in preparation</p>
+<p class="featured-research-status">Research note · related preprint</p>
 </div>
 <h2 id="featured-mixed-phase-title">Inequivalent states and continuous families</h2>
-<p>A mixed binary/ternary phase constructor gives 313 exactly certified state records in local dimension six. Exact local-unitary invariants distinguish classes, while explicit continuous families reveal deformations of seven- and nine-party AME states.</p>
-<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">Read the mixed-phase research note →</a></p>
+<p>The original note records 313 certified states in local dimension six. The new preprint extends the study to 500 seven-party states and 213 nine-party states, including two distinct continuous nine-party families and exact local isolation results.</p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">Read the mixed-phase research note →</a> <a href="{{ '/research/ame/composite-dimensions/#six-level-states' | relative_url }}">New results ↗</a></p>
 </article>
 </div>
 <div class="featured-research-grid">

@@ -3,7 +3,7 @@ title: Publications
 description: Selected publications and research profiles.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-04
 permalink: /publications/
 ---
 <section class="page-head">
@@ -14,6 +14,11 @@ permalink: /publications/
 </section>
 <article class="prose">
 <ol class="publication-list">
+<li>
+<strong><a href="https://arxiv.org/abs/2612.00509">Absolutely maximally entangled states in composite dimensions beyond product constructions</a></strong><br>
+Palash Pandya.<br>
+arXiv:2612.00509 (2026; v1 submitted 30 November). <a href="https://arxiv.org/abs/2612.00509">Preprint ↗</a> <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Research overview →</a>
+</li>
 <li>
 <strong><a href="https://arxiv.org/abs/2611.17216">Explicit Absolutely Maximally Entangled states in dimensions twice a prime power</a></strong><br>
 Palash Pandya.<br>

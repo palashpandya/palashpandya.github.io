@@ -3,7 +3,7 @@ title: Research
 description: Research directions in quantum information and computation.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-04
 permalink: /research/
 ---
 <section class="page-head">
@@ -15,11 +15,12 @@ permalink: /research/
 <p class="eyebrow">Research announcements · 2026</p>
 <h2>Recent research</h2>
 <ul class="text-list">
-<li><a href="{{ '/research/ame/ame-13-26/' | relative_url }}"><em>An absolutely maximally entangled state of thirteen 26-level systems</em></a> — research note (25 November 2026). An explicit AME(13,26) construction using a Paley graph, a bipartite Cauchy phase, and Hermite coupling, with exact checks on all 1,716 balanced cuts.</li>
+<li><a href="{{ '/research/ame/composite-dimensions/' | relative_url }}"><em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em></a> — <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a> (December 2026; submitted 30 November). Generalized seed coupling, AME(11,30) and AME(13,26), explicit dimension coverage, and exact six-level deformation and isolation results.</li>
+<li><a href="{{ '/research/ame/ame-13-26/' | relative_url }}"><em>An absolutely maximally entangled state of thirteen 26-level systems</em></a> — research note (25 November 2026). An explicit AME(13,26) construction using a Paley graph, a bipartite Cauchy phase, and Hermite coupling, with exact checks on all 1,716 balanced cuts. The construction is now included in <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>).</li>
 <li><a href="{{ '/research/ame/coupled-branch-families/' | relative_url }}"><em>Explicit Absolutely Maximally Entangled states in dimensions twice a prime power</em></a> — <a href="https://arxiv.org/abs/2611.17216">arXiv:2611.17216</a> (November 2026). Explicit coupled-branch families and the nine-party existence classification.</li>
 <li><a href="{{ '/research/ame/real-ame46/' | relative_url }}"><em>Euler's thirty-six officers need not all be entangled: real AME(4,6), families and classification</em></a> — <a href="https://arxiv.org/abs/2610.16673">arXiv:2610.16673</a> (October 2026; revised November).</li>
 </ul>
-<p>The <a href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">mixed-phase AME(7,6)/AME(9,6) project</a> remains a manuscript in preparation.</p>
+<p>The <a href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">mixed-phase AME(7,6)/AME(9,6) project</a> is preserved as a research note on the earlier manuscript. Section V of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> reports the expanded dataset and updated deformation and isolation results.</p>
 </section>
 <section class="section">
 <div class="card-grid">

@@ -3,7 +3,7 @@ title: Absolutely maximally entangled states
 description: Definitions and selected public research on AME states.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-04
 permalink: /research/ame/
 ---
 <section class="page-head">
@@ -23,11 +23,14 @@ permalink: /research/ame/
 <p>One diagnostic is the sum of squared deviations from maximal mixing across the relevant bipartitions:</p>
 <p>\[\mathcal L(\psi)=\sum_{|A|=\lfloor n/2\rfloor}\left\|\rho_A-\frac{I}{d^{|A|}}\right\|_F^2.\]</p>
 <p>For normalized pure states, \(\mathcal L(\psi)=0\) if and only if the state is AME. Finding low values numerically is not by itself an existence proof; careful validation is essential.</p>
+<h2>Composite dimensions beyond product constructions (2026)</h2>
+<p>The new preprint generalizes coupled-branch constructions to mixed seeds of arbitrary local dimension and spectrum, and develops mixed-phase cancellation over odd finite fields. It gives explicit AME(11,30) and AME(13,26) states, covers every integer dimension above ten at eleven parties except possibly twelve, and establishes existence from dimension 421 at thirteen parties. It also distinguishes continuous families from states that are locally isolated modulo local unitaries. Preprint: <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>. The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> are available.</p>
+<p><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the composite-dimensions preprint overview →</a></p>
 <h2>AME(13,26): thirteen 26-level systems (2026)</h2>
-<p>An explicit AME(13,26) state combines the binary Paley graph on thirteen vertices, a bipartite Cauchy phase over \(\mathbb F_{13}\), and Hermite coupling. Every six-party reduction is maximally mixed, with all 1,249,248 signed cancellation conditions verified exactly across 1,716 balanced cuts. This reaches local dimension 26 below the thirteen-party coupled-branch range. Research note, 25 November 2026; companion code and data are forthcoming.</p>
+<p>An explicit AME(13,26) state combines the binary Paley graph on thirteen vertices, a bipartite Cauchy phase over \(\mathbb F_{13}\), and Hermite coupling. Every six-party reduction is maximally mixed, with all 1,249,248 signed cancellation conditions verified exactly across 1,716 balanced cuts. This reaches local dimension 26 below the thirteen-party coupled-branch range. Research note, 25 November 2026. The construction and a shorter proof now appear in Section IV.4 of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>); the <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> include its exact checks.</p>
 <p><a class="link-arrow" href="{{ '/research/ame/ame-13-26/' | relative_url }}">Read the AME(13,26) research note →</a></p>
 <h2>Mixed-phase AME(9,6) and AME(7,6) states (2026)</h2>
-<p>A mixed binary/ternary phase constructor produces 313 exactly certified state records: 213 AME(9,6) states and 100 AME(7,6) states. Exact local-unitary invariants distinguish 19 seed-507 nine-party states and at least 99 seven-party classes. The project also gives explicit continuous families and studies which phase deformations preserve the AME conditions. Manuscript in preparation.</p>
+<p>The earlier research note records 313 exactly certified states. The new preprint reports 213 nine-party and 500 seven-party states, including 212 equivalence classes among the 213 nine-party records, at least 99 classes among the first 100 seven-party records, two distinct continuous nine-party families, and full-space local isolation of 211 nine-party states including Kitamura’s. See <a href="{{ '/research/ame/composite-dimensions/#six-level-states' | relative_url }}">the updated results</a>.</p>
 <p><a class="link-arrow" href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">Read the mixed-phase research note →</a></p>
 <h2>Coupled-branch AME families (2026)</h2>
 <p>Explicit AME(N,2q) families for N = 9, 11, 13, 15 and 17, with q an odd prime power in the stated ranges. The companion work records 23 exactly certified coupled examples, including AME(15,18), and symmetric realizations. Together with existing inputs, the nine-party constructions establish AME(9,d) existence for every integer d ≥ 3. Preprint: <a href="https://arxiv.org/abs/2611.17216">arXiv:2611.17216</a> (2026; v2, 13 November). The <a href="https://github.com/palashpandya/coupled-branch-ame">companion code and certificates are public</a>.</p>
