@@ -18,5 +18,14 @@
 <a href="{{ '/publications/' | relative_url }}">Publications</a>
 </nav></div></header>
 <main id="main" class="shell">{{ content }}</main>
-<footer class="site-footer"><div class="shell footer-wrap"><span>Palash Pandya · Quantum information research</span><span><a href="https://github.com/palashpandya">GitHub</a> · <a href="https://scholar.google.com/citations?user=RghaXS0AAAAJ&hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/palash-pandya-08a81047/">LinkedIn</a></span></div></footer>
+<footer class="site-footer"><div class="shell footer-wrap"><span>Palash Pandya · Quantum information research<br><small>Cookie-free analytics by <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a></small></span><span><a href="https://github.com/palashpandya">GitHub</a> · <a href="https://scholar.google.com/citations?user=RghaXS0AAAAJ&hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/palash-pandya-08a81047/">LinkedIn</a></span></div></footer>
+<script>
+document.querySelectorAll('a[href^="https://arxiv.org/abs/"], a[href^="https://arxiv.org/pdf/"]').forEach(function (link) {
+  var url = new URL(link.href);
+  link.setAttribute('data-goatcounter-click', 'arxiv' + url.pathname);
+  link.setAttribute('data-goatcounter-title', 'arXiv ' + url.pathname.replace(/^\/(abs|pdf)\//, ''));
+});
+</script>
+<script data-goatcounter="https://palashpandya775.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 </body></html>
