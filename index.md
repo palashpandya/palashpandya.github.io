@@ -3,7 +3,7 @@ title: Quantum Information Research
 description: Palash Pandya — foundational quantum information, entanglement, nonlocality, and computational research.
 layout: default
 date_created: 2026-03-16
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 <section class="hero">
 <p class="eyebrow">Foundational quantum information · Computational research</p>
@@ -12,6 +12,17 @@ last_modified_at: 2026-12-04
 <p class="lede">I am a postdoctoral researcher at the Centre for Theoretical Physics, Polish Academy of Sciences, in Warsaw. I study quantum information from mathematical and computational perspectives, with interests spanning entanglement, nonlocality, and optimization methods.</p>
 <div class="hero-actions"><a class="button" href="{{ '/research/' | relative_url }}">Explore research →</a><a class="link-arrow" href="{{ '/publications/' | relative_url }}">Selected publications ↗</a></div>
 </section>
+<div class="featured-research-grid">
+<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-ame13-new-title">
+<div class="featured-research-header">
+<p class="eyebrow">AME states · 12 December 2026</p>
+<p class="featured-research-status">Research announcement</p>
+</div>
+<h2 id="featured-ame13-new-title">Three new AME states at thirteen parties</h2>
+<p>Explicit analytical constructions establish the existence of AME(13,15), AME(13,21) and AME(13,24).</p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a></p>
+</article>
+</div>
 <div class="featured-research-grid">
 <article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-composite-title">
 <div class="featured-research-header">

@@ -3,7 +3,7 @@ title: Absolutely maximally entangled states
 description: Definitions and selected public research on AME states.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 permalink: /research/ame/
 ---
 <section class="page-head">
@@ -23,6 +23,9 @@ permalink: /research/ame/
 <p>One diagnostic is the sum of squared deviations from maximal mixing across the relevant bipartitions:</p>
 <p>\[\mathcal L(\psi)=\sum_{|A|=\lfloor n/2\rfloor}\left\|\rho_A-\frac{I}{d^{|A|}}\right\|_F^2.\]</p>
 <p>For normalized pure states, \(\mathcal L(\psi)=0\) if and only if the state is AME. Finding low values numerically is not by itself an existence proof; careful validation is essential.</p>
+<h2>Three new AME states at thirteen parties (2026)</h2>
+<p>Explicit analytical constructions establish the existence of AME(13,15), AME(13,21) and AME(13,24). Research announcement, 12 December 2026.</p>
+<p><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a></p>
 <h2>Composite dimensions beyond product constructions (2026)</h2>
 <p>The new preprint generalizes coupled-branch constructions to mixed seeds of arbitrary local dimension and spectrum, and develops mixed-phase cancellation over odd finite fields. It gives explicit AME(11,30) and AME(13,26) states, covers every integer dimension above ten at eleven parties except possibly twelve, and establishes existence from dimension 421 at thirteen parties. It also distinguishes continuous families from states that are locally isolated modulo local unitaries. Preprint: <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>. The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> are available.</p>
 <p><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the composite-dimensions preprint overview →</a></p>
