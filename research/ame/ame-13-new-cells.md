@@ -38,7 +38,7 @@ last_modified_at: 2026-12-18
 <p>All three existence results follow from exact mathematical constructions, rather than numerical approximations. The AME(13,15) and AME(13,21) states have additionally been directly certified through computational verification.</p>
 
 <h2>Research status</h2>
-<p>The construction details and supporting materials for these four results are not being released at this stage.</p>
+<p>The AME(11,12) construction will be presented in the forthcoming preprint. The construction details and supporting materials for these four results are not being released at this stage.</p>
 
 <p><a class="link-arrow" href="{{ '/research/ame/' | relative_url }}">← Back to AME research</a></p>
 </article>
