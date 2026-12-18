@@ -19,7 +19,7 @@ last_modified_at: 2026-12-18
 <p class="featured-research-status">Research announcement</p>
 </div>
 <h2 id="featured-ame13-new-title">Four new AME existence results at eleven and thirteen parties</h2>
-<p>New existence results establish AME(11,12), AME(13,15), AME(13,21) and AME(13,24). Together with previously reported results, AME(11,12) completes the eleven-party existence range for every integer local dimension greater than ten.</p>
+<p>AME(11,12) fills the remaining gap for eleven parties, establishing existence for every integer d ≥ 7. A minimum-rank ternary mixture gives AME(13,3q) for every prime power q ≥ 5, including AME(13,15), AME(13,21) and AME(13,24).</p>
 <p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a></p>
 </article>
 </div>
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <p class="featured-research-status"><a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
 </div>
 <h2 id="featured-composite-title">Beyond product constructions</h2>
-<p>Generalized coupled-branch constructions and mixed-phase cancellation give AME(11,30), AME(13,26), and explicit existence ranges for eleven and thirteen parties. Six-level states exhibit both continuous families of inequivalent states and local isolation modulo local unitaries.</p>
+<p>The revised preprint establishes AME(N,d) for all integer d ≥ 7, 43, 211 and 1525 at N = 11, 13, 15 and 17, respectively. It gives explicit constructions, rank-reduced uniform mixtures, and exact results on continuous families and local isolation of six-level states.</p>
 <p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the preprint overview →</a> <a href="https://arxiv.org/abs/2612.00509">Preprint ↗</a> <a href="https://github.com/palashpandya/ame-constructions-composite">Code and data ↗</a></p>
 </article>
 </div>
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 <p class="featured-research-status">Research note · <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
 </div>
 <h2 id="featured-ame1326-title">Thirteen maximally entangled 26-level systems</h2>
-<p>An explicit AME(13,26) state combines a Paley graph, a bipartite Cauchy phase, and Hermite coupling. Exact finite-field checks verify maximal mixing across all 1,716 balanced cuts, reaching local dimension 26 below the thirteen-party coupled-branch range.</p>
+<p>An explicit AME(13,26) state combines a Paley graph, a bipartite Cauchy phase, and Hermite coupling. Exact finite-field checks verify maximal mixing across all 1,716 balanced cuts, reaching local dimension 26 beyond the available parent-coupling construction.</p>
 <p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-26/' | relative_url }}">Read the AME(13,26) research note →</a> <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Broader preprint ↗</a></p>
 </article>
 <article class="featured-research" aria-labelledby="featured-mixed-phase-title">
