@@ -4,7 +4,7 @@ description: Generalized seed coupling, mixed-phase constructions, explicit AME 
 layout: default
 permalink: /research/ame/composite-dimensions/
 date_created: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 <section class="page-head">
 <p class="eyebrow">Research preprint · <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-04
 </tbody>
 </table>
 </div>
-<p>Here \(q\) is a prime power in the rows expressed in terms of \(q\). These ranges are sufficient, not nonexistence bounds; in particular AME(11,12) remains open.</p>
+<p>Here \(q\) is a prime power in the rows expressed in terms of \(q\). These ranges are sufficient, not nonexistence bounds. AME(11,12) was left open by the preprint. <strong>Update, 18 December 2026:</strong> the <a href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">subsequent research announcement</a> establishes AME(11,12), completing existence for every integer local dimension d &gt; 10 at eleven parties when combined with the preprint's results.</p>
 
 <h2>Mixed-phase cancellation and AME(13,26)</h2>
 <p>When each party consists of a qubit and an odd-prime-power system, extend Kitamura's mixed-phase form by using a binary graph sign and a finite-field additive character:</p>
@@ -64,7 +64,7 @@ last_modified_at: 2026-12-04
 <p><a class="link-arrow" href="{{ '/research/ame/mixed-phase-ame6/' | relative_url }}">Read the earlier mixed-phase research note →</a></p>
 
 <h2>Scope and open problems</h2>
-<p>The two approaches have complementary strengths. Modular coupling proves families but requires sufficiently many parent branches. Mixed-phase cancellation can access smaller dimensions at the price of joint design and finite exact verification. The results do not settle AME(11,12), the remaining AME(13,2q) cases with \(q=5,7,9,11\), or the six-level cases at eight and ten parties.</p>
+<p>The two approaches have complementary strengths. Modular coupling proves families but requires sufficiently many parent branches. Mixed-phase cancellation can access smaller dimensions at the price of joint design and finite exact verification. The preprint did not settle AME(11,12) (see the subsequent announcement above), the remaining AME(13,2q) cases with \(q=5,7,9,11\), or the six-level cases at eight and ten parties.</p>
 
 <h2>Preprint and reproducibility</h2>
 <div class="notice"><strong>Preprint available.</strong> Palash Pandya, <em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em>, <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a> (2026). The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> provide seed and state records, exact finite-field checks, the mixed-phase search, and full-space rank calculations.</div>

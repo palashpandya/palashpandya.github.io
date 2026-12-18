@@ -3,7 +3,7 @@ title: Absolutely maximally entangled states
 description: Definitions and selected public research on AME states.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 permalink: /research/ame/
 ---
 <section class="page-head">
@@ -23,11 +23,11 @@ permalink: /research/ame/
 <p>One diagnostic is the sum of squared deviations from maximal mixing across the relevant bipartitions:</p>
 <p>\[\mathcal L(\psi)=\sum_{|A|=\lfloor n/2\rfloor}\left\|\rho_A-\frac{I}{d^{|A|}}\right\|_F^2.\]</p>
 <p>For normalized pure states, \(\mathcal L(\psi)=0\) if and only if the state is AME. Finding low values numerically is not by itself an existence proof; careful validation is essential.</p>
-<h2>Three new AME states at thirteen parties (2026)</h2>
-<p>Explicit analytical constructions establish the existence of AME(13,15), AME(13,21) and AME(13,24). Research announcement, 12 December 2026.</p>
+<h2>Four new AME existence results at eleven and thirteen parties (2026)</h2>
+<p>New existence results establish AME(11,12), AME(13,15), AME(13,21) and AME(13,24). Together with previously reported results, AME(11,12) completes the eleven-party existence range for every integer local dimension greater than ten. Research announcement, 12 December 2026; updated 18 December 2026.</p>
 <p><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a></p>
 <h2>Composite dimensions beyond product constructions (2026)</h2>
-<p>The new preprint generalizes coupled-branch constructions to mixed seeds of arbitrary local dimension and spectrum, and develops mixed-phase cancellation over odd finite fields. It gives explicit AME(11,30) and AME(13,26) states, covers every integer dimension above ten at eleven parties except possibly twelve, and establishes existence from dimension 421 at thirteen parties. It also distinguishes continuous families from states that are locally isolated modulo local unitaries. Preprint: <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>. The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> are available.</p>
+<p>The new preprint generalizes coupled-branch constructions to mixed seeds of arbitrary local dimension and spectrum, and develops mixed-phase cancellation over odd finite fields. It gives explicit AME(11,30) and AME(13,26) states, covers every integer dimension above ten at eleven parties except possibly twelve (the latter case is addressed in the <a href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">subsequent announcement</a>), and establishes existence from dimension 421 at thirteen parties. It also distinguishes continuous families from states that are locally isolated modulo local unitaries. Preprint: <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>. The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> are available.</p>
 <p><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the composite-dimensions preprint overview →</a></p>
 <h2>AME(13,26): thirteen 26-level systems (2026)</h2>
 <p>An explicit AME(13,26) state combines the binary Paley graph on thirteen vertices, a bipartite Cauchy phase over \(\mathbb F_{13}\), and Hermite coupling. Every six-party reduction is maximally mixed, with all 1,249,248 signed cancellation conditions verified exactly across 1,716 balanced cuts. This reaches local dimension 26 below the thirteen-party coupled-branch range. Research note, 25 November 2026. The construction and a shorter proof now appear in Section IV.4 of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>); the <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> include its exact checks.</p>
