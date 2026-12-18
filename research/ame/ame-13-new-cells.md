@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 
 <article class="prose">
 
-<h2>Eleven-party result — 18 December 2026</h2>
+<h2>Eleven-party result — 14 December 2026</h2>
 <p>The explicit AME(11,12) state is a superposition of three product branches, each pairing a basis state of a rank-three, five-uniform ternary stabilizer mixture with a local Pauli translate of an AME(11,4) state. Each party holds a qutrit and a four-level system, giving local dimension 12.</p>
 <p>The two factors share the task of eliminating interference. Of the 462 five-party subsets, only 30 can support a cross term in the ternary factor; the four-level factor allows cross terms on 105 subsets, none of which overlaps those 30. The diagonal terms supply the maximally mixed reduction. Thus the construction is exact on every cut:</p>
 <div class="family-equations">
