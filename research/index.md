@@ -1,9 +1,9 @@
 ---
 title: Research
-description: Research directions in quantum information and computation.
+description: Palash Pandya's quantum information research, including AME states beyond product constructions, existence thresholds, nonlocality, and computational methods.
 layout: default
 date_created: 2026-10-08
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 permalink: /research/
 ---
 <section class="page-head">
@@ -15,9 +15,9 @@ permalink: /research/
 <p class="eyebrow">Research announcements · 2026</p>
 <h2>Recent research</h2>
 <ul class="text-list">
-<li><a href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}"><em>Four new AME existence results at eleven and thirteen parties</em></a> — research announcement (12 December 2026; updated 18 December 2026). AME(11,12) fills the remaining gap for eleven parties, establishing existence for every integer d ≥ 7. A minimum-rank ternary mixture gives AME(13,3q) for every prime power q ≥ 5, including AME(13,15), AME(13,21) and AME(13,24).</li>
-<li><a href="{{ '/research/ame/composite-dimensions/' | relative_url }}"><em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em></a> — <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a> (v1 submitted 30 November; v2 submitted 18 December 2026). Explicit constructions and existence for all integer d ≥ 7, 43, 211 and 1525 at 11, 13, 15 and 17 parties, respectively; exact six-level deformation and isolation results.</li>
-<li><a href="{{ '/research/ame/ame-13-26/' | relative_url }}"><em>An absolutely maximally entangled state of thirteen 26-level systems</em></a> — research note (25 November 2026). An explicit AME(13,26) construction using a Paley graph, a bipartite Cauchy phase, and Hermite coupling, with exact checks on all 1,716 balanced cuts. The construction is now included in <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>).</li>
+<li><a href="{{ '/research/ame/composite-dimensions/' | relative_url }}"><em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em></a> — <a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a> (v1 submitted 30 November; v2 dated 18 December 2026, now public). Explicit sufficient existence ranges d ≥ 7, 43, 211 and 1525 for 11, 13, 15 and 17 parties, respectively; new minimum-rank and correlated uniform seeds, and exact six-level deformation and isolation results. <a href="https://arxiv.org/html/2612.00509v2">Read v2 ↗</a> · <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">Supplement ↗</a></li>
+<li><a href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}"><em>Four new AME existence results at eleven and thirteen parties</em></a> — research announcement (discoveries on 12 and 14 December 2026; now in arXiv v2). AME(11,12) fills the remaining gap for eleven parties, establishing existence for every integer d ≥ 7. A minimum-rank ternary mixture gives AME(13,3q) for every prime power q ≥ 5, including AME(13,15), AME(13,21) and AME(13,24).</li>
+<li><a href="{{ '/research/ame/ame-13-26/' | relative_url }}"><em>An absolutely maximally entangled state of thirteen 26-level systems</em></a> — research note (25 November 2026). An explicit AME(13,26) construction using a Paley graph, a bipartite Cauchy phase, and Hermite coupling, with exact checks on all 1,716 balanced cuts. The construction is now included in <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a>).</li>
 <li><a href="{{ '/research/ame/coupled-branch-families/' | relative_url }}"><em>Explicit Absolutely Maximally Entangled states in dimensions twice a prime power</em></a> — <a href="https://arxiv.org/abs/2611.17216">arXiv:2611.17216</a> (November 2026). Explicit coupled-branch families and the nine-party existence classification.</li>
 <li><a href="{{ '/research/ame/real-ame46/' | relative_url }}"><em>Euler's thirty-six officers need not all be entangled: real AME(4,6), families and classification</em></a> — <a href="https://arxiv.org/abs/2610.16673">arXiv:2610.16673</a> (October 2026; revised November).</li>
 </ul>

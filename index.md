@@ -1,9 +1,9 @@
 ---
 title: Quantum Information Research
-description: Palash Pandya — foundational quantum information, entanglement, nonlocality, and computational research.
+description: Palash Pandya — quantum information, multipartite entanglement, AME state constructions and existence results, nonlocality, and computational research.
 layout: default
 date_created: 2026-03-16
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 <section class="hero">
 <p class="eyebrow">Foundational quantum information · Computational research</p>
@@ -13,32 +13,39 @@ last_modified_at: 2026-12-18
 <div class="hero-actions"><a class="button" href="{{ '/research/' | relative_url }}">Explore research →</a><a class="link-arrow" href="{{ '/publications/' | relative_url }}">Selected publications ↗</a></div>
 </section>
 <div class="featured-research-grid">
-<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-ame13-new-title">
+<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-composite-title">
 <div class="featured-research-header">
-<p class="eyebrow">AME states · Updated 18 December 2026</p>
-<p class="featured-research-status">Research announcement</p>
+<p class="eyebrow">Composite-dimensional AME states · Version 2 · December 2026</p>
+<p class="featured-research-status"><a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a> · Public preprint</p>
 </div>
-<h2 id="featured-ame13-new-title">Four new AME existence results at eleven and thirteen parties</h2>
-<p>AME(11,12) fills the remaining gap for eleven parties, establishing existence for every integer d ≥ 7. A minimum-rank ternary mixture gives AME(13,3q) for every prime power q ≥ 5, including AME(13,15), AME(13,21) and AME(13,24).</p>
-<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a></p>
+<h2 id="featured-composite-title">Beyond product constructions — Version 2</h2>
+<p>The public revision establishes explicit sufficient existence ranges for absolutely maximally entangled states:</p>
+<div class="research-table-wrap" role="region" aria-label="Explicit AME existence ranges" tabindex="0">
+<table class="research-table">
+<thead><tr><th scope="col">Parties N</th><th scope="col">Every integer local dimension d</th></tr></thead>
+<tbody><tr><th scope="row">11</th><td>d ≥ 7</td></tr><tr><th scope="row">13</th><td>d ≥ 43</td></tr><tr><th scope="row">15</th><td>d ≥ 211</td></tr><tr><th scope="row">17</th><td>d ≥ 1525</td></tr></tbody>
+</table>
+</div>
+<p>Version 2 closes the eleven-party gap at d = 12, introduces minimum-rank and correlated uniform mixtures at thirteen parties, and sharply improves the fifteen-party bound. The paper also distinguishes continuous families from locally isolated six-level AME states.</p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the preprint overview →</a> <a href="https://arxiv.org/abs/2612.00509v2">arXiv v2 ↗</a> <a href="https://github.com/palashpandya/ame-constructions-composite">Code and data ↗</a> <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">Supplement ↗</a></p>
 </article>
 </div>
 <div class="featured-research-grid">
-<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-composite-title">
+<article class="featured-research" style="grid-column: 1 / -1;" aria-labelledby="featured-ame13-new-title">
 <div class="featured-research-header">
-<p class="eyebrow">Composite-dimensional AME states · December 2026</p>
-<p class="featured-research-status"><a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
+<p class="eyebrow">AME states · Discoveries 12 and 14 December 2026</p>
+<p class="featured-research-status">Research announcement · Now in <a href="https://arxiv.org/abs/2612.00509v2">arXiv v2</a></p>
 </div>
-<h2 id="featured-composite-title">Beyond product constructions</h2>
-<p>The revised preprint establishes AME(N,d) for all integer d ≥ 7, 43, 211 and 1525 at N = 11, 13, 15 and 17, respectively. It gives explicit constructions, rank-reduced uniform mixtures, and exact results on continuous families and local isolation of six-level states.</p>
-<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Read the preprint overview →</a> <a href="https://arxiv.org/abs/2612.00509">Preprint ↗</a> <a href="https://github.com/palashpandya/ame-constructions-composite">Code and data ↗</a></p>
+<h2 id="featured-ame13-new-title">Four new AME existence results at eleven and thirteen parties</h2>
+<p>AME(11,12) fills the remaining gap for eleven parties, establishing existence for every integer d ≥ 7. A minimum-rank ternary mixture gives AME(13,3q) for every prime power q ≥ 5, including AME(13,15), AME(13,21) and AME(13,24).</p>
+<p class="featured-research-links"><a class="link-arrow" href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">Read the research announcement →</a> <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">Preprint overview ↗</a></p>
 </article>
 </div>
 <div class="featured-research-grid">
 <article class="featured-research" aria-labelledby="featured-ame1326-title">
 <div class="featured-research-header">
 <p class="eyebrow">AME(13,26) · 25 November 2026</p>
-<p class="featured-research-status">Research note · <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
+<p class="featured-research-status">Research note · <a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a></p>
 </div>
 <h2 id="featured-ame1326-title">Thirteen maximally entangled 26-level systems</h2>
 <p>An explicit AME(13,26) state combines a Paley graph, a bipartite Cauchy phase, and Hermite coupling. Exact finite-field checks verify maximal mixing across all 1,716 balanced cuts, reaching local dimension 26 beyond the available parent-coupling construction.</p>

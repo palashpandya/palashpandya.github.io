@@ -4,10 +4,10 @@ description: Exactly certified mixed binary/ternary phase states, local-unitary 
 layout: default
 permalink: /research/ame/mixed-phase-ame6/
 date_created: 2026-11-09
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 <section class="page-head">
-<p class="eyebrow">Research note · Related preprint available</p>
+<p class="eyebrow">Research note · Related preprint v2 available</p>
 <h1>Mixed-phase AME states in local dimension six</h1>
 {% include page-dates.html %}
 <p class="lede">Exactly certified AME(9,6) and AME(7,6) states, local-unitary invariants, and continuous families of seven and nine six-level systems.</p>
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 
 <article class="prose">
 
-<p>This note summarizes <em>Inequivalent and continuous families of absolutely maximally entangled states of seven and nine six-level systems</em>, the manuscript as of 9 November 2026. This page preserves that research snapshot. Related results and substantial extensions now appear in Section V of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>). The project studies how many essentially different states can be constructed at these parameters and which of them admit continuous deformations. Its <a href="#materials">companion research package</a> combines a seeded constructor, exact certificates, invariant calculations, and numerical corroboration.</p>
+<p>This note summarizes <em>Inequivalent and continuous families of absolutely maximally entangled states of seven and nine six-level systems</em>, the manuscript as of 9 November 2026. This page preserves that research snapshot. Related results and substantial extensions now appear in Section V of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a>). The project studies how many essentially different states can be constructed at these parameters and which of them admit continuous deformations. Its <a href="#materials">companion research package</a> combines a seeded constructor, exact certificates, invariant calculations, and numerical corroboration.</p>
 
 <h2>A mixed binary/ternary phase construction</h2>
 <p>Each local six-level system is written as a qubit and a qutrit, with basis label \(z=3x+y\), where \(x\in\{0,1\}\) and \(y\in\mathbb F_3\). The state has flat amplitudes with phases</p>
@@ -58,13 +58,13 @@ last_modified_at: 2026-12-04
 <p>An exact free-edge rule determines when a two-site binary phase preserves the AME conditions for all real angles. In the nine-party dataset it identifies the three family bases. The seven-party study includes a steered two-parameter construction and further phase and amplitude deformations.</p>
 <p>The tangent calculations concern a specified ansatz with fixed \(C\) and \(B\). A tangent-kernel dimension does not by itself establish that all directions integrate jointly, and rigidity within this ansatz does not imply rigidity under arbitrary AME deformations.</p>
 
-<h2>Update: composite-dimensions preprint (December 2026)</h2>
-<p>Section V of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>) expands the seven-party search to 500 successful runs out of 500, with the original 213 nine-party records obtained in 220 runs. It establishes 212 equivalence classes among the 213 nine-party records and separates Kitamura’s state from all of them. It also proves full-space local isolation, modulo local unitaries, for Kitamura’s state and 210 further nine-party states. For these states the real dimension of the linearized AME kernel is 316, exactly that of the local-unitary orbit. This is stronger than the fixed-ansatz tangent calculations in the original snapshot.</p>
+<h2>Update: public composite-dimensions preprint, Version 2 (December 2026)</h2>
+<p>Section V of <a href="{{ '/research/ame/composite-dimensions/' | relative_url }}">the preprint overview</a> (<a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a>) expands the seven-party search to 500 successful runs out of 500, with the original 213 nine-party records obtained in 220 runs. It establishes 212 equivalence classes among the 213 nine-party records and separates Kitamura’s state from all of them. It also proves full-space local isolation, modulo local unitaries, for Kitamura’s state and 210 further nine-party states. For these states the real dimension of the linearized AME kernel is 316, exactly that of the local-unitary orbit. This is stronger than the fixed-ansatz tangent calculations in the original snapshot.</p>
 <p>The preprint reports the two continuous nine-party families described above and exact deformation curves for seven-party states. Its <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> include the expanded search, invariant calculations, and full-space rank analysis.</p>
 <h2 id="materials">Reproducibility and materials</h2>
 <p>The <a href="https://github.com/palashpandya/mixed-phase-ame6">mixed-phase-ame6 companion repository</a> contains state records, exact certificates, invariant evaluators, reconstruction scripts, and numerical checks. Code is licensed under MIT; data and results under CC BY 4.0. This note reflects its README and manuscript draft at <a href="https://github.com/palashpandya/mixed-phase-ame6/tree/ba3554b5db5aeedf3060fedbe93862b8f7dd638e">the 9 November 2026 source revision</a>.</p>
 
-<div class="notice"><strong>Related preprint available.</strong> The original mixed-phase project repository remains private and its links require access. The results reported in the broader preprint are available as <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a>, with the <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a>. The earlier note is retained as a dated snapshot rather than treated as a separate published manuscript.</div>
+<div class="notice"><strong>Related preprint version 2 available.</strong> The original mixed-phase project repository remains private and its links require access. The results reported in the broader preprint are available in the public <a href="https://arxiv.org/html/2612.00509v2">version 2 manuscript</a>, dated 18 December 2026, as <a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a>, with the <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a>. The earlier note is retained as a dated snapshot rather than treated as a separate published manuscript.</div>
 
 <p><a class="link-arrow" href="{{ '/research/ame/' | relative_url }}">← Back to AME research</a></p>
 </article>

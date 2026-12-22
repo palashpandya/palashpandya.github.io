@@ -1,13 +1,13 @@
 ---
 title: Absolutely maximally entangled states in composite dimensions beyond product constructions
-description: Generalized seed coupling, mixed-phase constructions, explicit AME existence ranges, and continuous families and local isolation in composite dimensions.
+description: arXiv:2612.00509v2 — AME states beyond products, three interference cancellation mechanisms, explicit existence bounds for 11, 13, 15 and 17 parties, and exact certificates.
 layout: default
 permalink: /research/ame/composite-dimensions/
 date_created: 2026-12-04
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 <section class="page-head">
-<p class="eyebrow">Research preprint · <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a></p>
+<p class="eyebrow">Research preprint · Version 2 · <a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a></p>
 <h1>Absolutely maximally entangled states in composite dimensions beyond product constructions</h1>
 {% include page-dates.html %}
 <p class="lede">Constructions through uniform mixed states and interference cancellation, with improved existence ranges for eleven, thirteen, fifteen and seventeen parties and exact tests of continuous freedom and local isolation.</p>
@@ -15,7 +15,32 @@ last_modified_at: 2026-12-18
 
 <article class="prose">
 
-<p>This page summarizes my preprint <a href="https://arxiv.org/abs/2612.00509"><em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em></a> (arXiv:2612.00509, v1 submitted 30 November 2026). This overview incorporates version 2, submitted 18 December 2026 and expected to appear on arXiv on 21 December; the accompanying code and data are already public. Factoring each local system does not generally produce an AME state by tensor products, because the required states of the factors may not exist. The paper instead uses interference cancellation between branches and compares a modular coupling construction with cancellation in mixed-phase states.</p>
+<p>This page summarizes my preprint <a href="https://arxiv.org/abs/2612.00509"><em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em></a> (arXiv:2612.00509). Version 1 was submitted on 30 November 2026; version 2, dated 18 December 2026, is now publicly available on arXiv together with the companion code and supplementary data. Factoring each local system does not generally produce an AME state by tensor products, because the required states of the factors may not exist. The paper uses interference cancellation to construct states beyond such products.</p>
+<div class="notice"><strong>Version 2 is available.</strong> <a href="https://arxiv.org/abs/2612.00509v2">arXiv v2 ↗</a> · <a href="https://arxiv.org/html/2612.00509v2">HTML ↗</a> · <a href="https://arxiv.org/pdf/2612.00509v2">PDF ↗</a> · <a href="https://github.com/palashpandya/ame-constructions-composite">Code and data ↗</a> · <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">Supplement ↗</a></div>
+
+<h2 id="version-2">What's new in Version 2</h2>
+<p>The revision expands the construction results and gives explicit sufficient existence bounds for four odd party numbers:</p>
+<div class="research-table-wrap" role="region" aria-label="Version 2 sufficient AME existence bounds" tabindex="0">
+<table class="research-table">
+<thead><tr><th scope="col">Parties N</th><th scope="col">Existence for every integer d</th><th scope="col">Key ingredients</th></tr></thead>
+<tbody>
+<tr><th scope="row">11</th><td>d ≥ 7</td><td>AME(11,12) closes the gap</td></tr>
+<tr><th scope="row">13</th><td>d ≥ 43</td><td>Minimum-rank ternary mixture and correlated logical registers</td></tr>
+<tr><th scope="row">15</th><td>d ≥ 211</td><td>Additional uniform seeds, direct states and products</td></tr>
+<tr><th scope="row">17</th><td>d ≥ 1525</td><td>Correlated six- and twelve-level seeds and iterative coverage</td></tr>
+</tbody>
+</table>
+</div>
+<p>At thirteen parties the revision obtains AME(13,15), AME(13,21), AME(13,24), AME(13,60) and AME(13,66). At fifteen parties the explicit bound improves from the corrected version-1 bound of 25,804,800 to 211. All four ranges are sufficient existence results; they do not imply nonexistence below the displayed thresholds. The version-2 supplement contains the new construction records and finite coverage checks.</p>
+<p>The <a href="{{ '/research/ame/ame-13-new-cells/' | relative_url }}">dated eleven- and thirteen-party discovery announcement</a> is retained as a separate research note.</p>
+
+<h2>Three ways to cancel interference</h2>
+<p>Section II and Figure 1 of the <a href="https://arxiv.org/html/2612.00509v2">revised manuscript</a> distinguish three mechanisms for removing contributions from different branches in a reduced density matrix:</p>
+<ol>
+<li><strong>Cancellation by one factor.</strong> An even-party AME parent supplies branches whose reduced cross terms vanish on all relevant cuts. The other factor can be a uniform mixed state rather than a pure AME state.</li>
+<li><strong>Complementary cuts.</strong> Which factor kills a cross term may depend on the retained parties. AME(11,12) is a direct example, with disjoint sets of cuts allowing interference in each factor.</li>
+<li><strong>Cancellation after summation.</strong> Individual contributions can remain nonzero while their sum vanishes. The mixed-phase AME(13,26) construction illustrates this mechanism.</li>
+</ol>
 
 <h2>Generalized coupling from uniform mixed seeds</h2>
 <p>For \(N=2k+1\), let \(\rho\) be a \(k\)-uniform density matrix on \(N\) parties of local dimension \(r\), with rank \(R\) and spectral decomposition \(\rho=\sum_{\mu=1}^{R}\lambda_\mu|u_\mu\rangle\langle u_\mu|\). An AME\((N+1,q)\) parent supplies \(q\) projected branches. If \(q\ge R\), choose \(R\) of these branches and form</p>
@@ -64,7 +89,7 @@ last_modified_at: 2026-12-18
 \]
 </div>
 <p>For a symmetric zero-diagonal matrix \(M\), \(f_M(z)=\sum_{i\lt j}M_{ij}z_i z_j\). Here \(\chi\) is the standard additive character of \(\mathbb F_q\); \(G\) determines the binary signs, and \(H,B,C\) determine the finite-field phases. On each balanced cut the finite-field summation first imposes a linear equation, and a binary sign cancellation removes the surviving off-diagonal entries.</p>
-<p>At thirteen parties the Paley graph, bipartite Cauchy matrix and a closed Hermite interpolation formula give an explicit AME(13,26) state. Section IV D and Appendices F–G reduce its proof to 32 symmetry-orbit representatives and report an independent exact check on all 1,716 balanced cuts. The original November 25 research note gives the construction and detailed verification:</p>
+<p>At thirteen parties the Paley graph, bipartite Cauchy matrix and a closed Hermite interpolation formula give an explicit AME(13,26) state. Section IV.4 and Appendices F–G reduce its proof to 32 symmetry-orbit representatives and report an independent exact check on all 1,716 balanced cuts. The original November 25 research note gives the construction and detailed verification:</p>
 <p><a class="link-arrow" href="{{ '/research/ame/ame-13-26/' | relative_url }}">Read the AME(13,26) research note →</a></p>
 
 <h2 id="six-level-states">Continuous families and locally isolated six-level states</h2>
@@ -76,7 +101,10 @@ last_modified_at: 2026-12-18
 <p>The approaches have complementary strengths. Parent coupling requires sufficiently many branches; sharing cancellation between factors and using mixed-phase sums can reach dimensions outside that prescription. The revised constructions leave the thirteen-party dimensions \(d=2,3,4,6,10,12,14,18,22,30,42\) uncovered (this list is not a classification of nonexistence). In particular a six-uniform six-level seed of rank at most seven would give AME(13,42). The six-level cases at eight and ten parties are not addressed by these new constructions.</p>
 
 <h2>Preprint and reproducibility</h2>
-<div class="notice"><strong>Version 2 submitted; supplementary data available.</strong> Palash Pandya, <em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em>, <a href="https://arxiv.org/abs/2612.00509">arXiv:2612.00509</a> (2026). The <a href="https://github.com/palashpandya/ame-constructions-composite">public companion code and data</a> provide seed and state records, exact finite-field checks, the mixed-phase search, and full-space rank calculations. The <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">version 2 supplement</a> includes the AME(11,12) formula, two independent tests, higher-party constructions and coverage checks.</div>
-<p><a href="https://arxiv.org/pdf/2612.00509">Read the arXiv PDF (current public version) ↗</a> · <a href="https://arxiv.org/html/2612.00509v1">Read v1 in HTML ↗</a> · <a href="https://github.com/palashpandya/ame-constructions-composite">Companion repository ↗</a></p>
+<div class="notice"><strong>Version 2 and its supplement are public.</strong> Palash Pandya, <em>Absolutely maximally entangled states in composite dimensions beyond product constructions</em>, <a href="https://arxiv.org/abs/2612.00509v2">arXiv:2612.00509v2</a> (18 December 2026). The <a href="https://github.com/palashpandya/ame-constructions-composite">companion repository</a> provides seed and state records, exact finite-field checks, the mixed-phase search, and full-space rank calculations. The <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">version 2 supplement</a> includes the AME(11,12) formula, two independent tests, higher-party constructions and coverage checks.</div>
+<p>To reproduce the version-2 supplementary checks, clone the companion repository and run the following command from its root (requires a C++20 compiler with OpenMP and Python 3):</p>
+<pre><code>bash supplement/check.sh</code></pre>
+<p>Compare the output with <a href="https://github.com/palashpandya/ame-constructions-composite/blob/main/supplement/check.log">supplement/check.log</a>. See the <a href="https://github.com/palashpandya/ame-constructions-composite/tree/main/supplement">supplement README and data</a> for the scope of these checks; the broader mixed-phase and full-space tests are documented in the repository README.</p>
+<p><a href="https://arxiv.org/abs/2612.00509">arXiv abstract (latest version) ↗</a> · <a href="https://arxiv.org/html/2612.00509v2">Read v2 in HTML ↗</a> · <a href="https://arxiv.org/pdf/2612.00509v2">Download v2 PDF ↗</a> · <a href="https://arxiv.org/abs/2612.00509v1">Version 1 ↗</a> · <a href="https://github.com/palashpandya/ame-constructions-composite">Companion repository ↗</a></p>
 <p><a class="link-arrow" href="{{ '/research/ame/' | relative_url }}">← Back to AME research</a></p>
 </article>
